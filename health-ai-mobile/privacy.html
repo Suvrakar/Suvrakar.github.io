@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HealthTwin Privacy Policy</title>
+<meta name="description" content="Privacy policy for HealthTwin, the personal health records app for Android.">
+<link rel="canonical" href="https://suvrakar.github.io/health-ai-mobile/privacy.html">
+<style>
+:root{--bg:#ffffff;--fg:#1a1c21;--muted:#5b6270;--line:#e3e6ec;--accent:#1a63ea;}
+@media (prefers-color-scheme: dark){:root{--bg:#0e1015;--fg:#f2f4f7;--muted:#9aa3b2;--line:#2c313c;--accent:#6596f1;}}
+html{background:var(--bg);}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px;}
+h1{font-size:28px;line-height:1.25;margin:0 0 4px;}
+h2{font-size:20px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--line);}
+a{color:var(--accent);}
+em{color:var(--muted);}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;display:block;overflow-x:auto;}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);}
+th{color:var(--muted);font-weight:600;}
+</style>
+</head>
+<body><main>
+<h1>HealthTwin Privacy Policy</h1>
+<p><em>HealthTwin: Health Records (Android, package com.healthtwin.app) · Last updated: 28 November 2026</em></p>
+<p>HealthTwin ("the app") is a personal health records app for Android, made by Suvrakar. It keeps your lab reports, readings and medicines in one place. This policy explains what the app does with your information. The same policy is in the app under <strong>You → Privacy policy</strong>.</p>
+<p><strong>In short: you put your health records into HealthTwin and they are stored in your own account, which only you and the family members you invite can see. Your data is never sold, used for advertising or shared with data brokers. The app has no ads and no analytics or tracking. Report photos are sent to Google Gemini only when you scan and only after you agree. The assistant that answers questions and explains results runs on your phone. You can delete your account and all its data inside the app at any time.</strong></p>
+
+<h2>1. Information the app keeps</h2>
+<p>Everything below is provided by you. It is used only to show your records back to you and to the people you choose to share with.</p>
+<table>
+<thead><tr><th>Information</th><th>Where it is kept</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><strong>Account:</strong> your email address</td><td>Google Firebase Authentication</td><td>To sign in and keep your records with your account.</td></tr>
+<tr><td><strong>Profile:</strong> name, photo, date of birth, sex, blood group, medicines, allergies, emergency contact</td><td>Your account in Google Cloud Firestore</td><td>To show your health profile, your emergency card and age- or sex-specific ranges.</td></tr>
+<tr><td><strong>Reports you scan:</strong> results, report details (for example the lab and referring doctor) and photos of the pages</td><td>Your account in Cloud Firestore</td><td>To show your results over time and the original report to your doctor.</td></tr>
+<tr><td><strong>Readings, mood check-ins and notes</strong> you log</td><td>Your account in Cloud Firestore</td><td>To track them over time.</td></tr>
+<tr><td><strong>Family members you add</strong>, and who you share your records with</td><td>Your account in Cloud Firestore</td><td>To share records only with the people you invite.</td></tr>
+<tr><td><strong>AI answers you report</strong>, with your note</td><td>Your account in Cloud Firestore</td><td>To review and improve answers that were wrong or unhelpful.</td></tr>
+<tr><td><strong>A copy of your records, saved explanations and reminder settings</strong></td><td>On your phone only</td><td>So the app works offline and opens quickly. Removed when you sign out.</td></tr>
+</tbody>
+</table>
+<p>Your records are encrypted in transit and at rest. Security rules let only your account read or change them, plus the people you choose to share with. The app turns off Android cloud backup, so your health data is not copied into your device backups.</p>
+
+<h2>2. What the app does not collect</h2>
+<p>No location, contacts, microphone, call or SMS data, and no advertising identifiers. There are no ads, no analytics and no tracking. Your data is never sold, never used for advertising, credit, insurance or employment decisions, and never shared with data brokers.</p>
+
+<h2>3. Report photos and Google Gemini</h2>
+<p>To read a report, the photo of its pages is sent to Google Gemini through Firebase AI Logic, only when you scan a report and only after you agree the first time. Google may use this content to improve its products, and people may review it, under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>. You can always choose to read reports on the phone instead, without sending anything.</p>
+
+<h2>4. The private assistant</h2>
+<p>"Ask about your health" and "What your results mean" run entirely on your phone, using an open-source model you download once (Qwen2.5, from Hugging Face). Your questions and records are not sent anywhere for them. The assistant gives general information only: it does not name medicines or doses and does not diagnose. You can report any answer from the app.</p>
+
+<h2>5. Sharing with family</h2>
+<p>Only people you invite with a one-time code (valid for 48 hours) can see your records, and only if you allow it can they add to them. They cannot change or delete your records. You can remove anyone's access at any time, and it ends at once.</p>
+
+<h2>6. Reminders and notifications</h2>
+<p>Medicine and retest reminders are scheduled on your phone itself; no server sends them and no notification token is collected. On a locked phone only "HealthTwin" is shown until you unlock it. You can turn reminders off in the app or in your phone's settings.</p>
+
+<h2>7. Permissions</h2>
+<table>
+<thead><tr><th>Permission</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Camera</td><td>To photograph a report. Only when you choose to scan.</td></tr>
+<tr><td>Notifications</td><td>For medicine and retest reminders. Optional.</td></tr>
+<tr><td>Fingerprint or face unlock</td><td>To lock the app, if you turn it on. The app never receives your fingerprint or face data.</td></tr>
+<tr><td>Internet</td><td>To save your records to your account and read reports.</td></tr>
+</tbody>
+</table>
+<p>Photos are picked with Android's photo picker, so the app cannot see the rest of your gallery.</p>
+
+<h2>8. Service providers</h2>
+<ul>
+<li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, AI Logic): sign-in, storage and reading report photos. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+<li><strong>Google Sign-In</strong>, if you choose to sign in with Google.</li>
+<li><strong>Hugging Face</strong>, which hosts the assistant's model file; downloading it sends no personal data.</li>
+</ul>
+
+<h2>9. Keeping and deleting your data</h2>
+<p>Your data is kept for as long as you have an account. You can delete any report, reading or note from its screen. To delete your account and everything in it, go to <strong>You → Delete account</strong> in the app; it is deleted at once and cannot be recovered. Without the app, see <a href="delete-data.html">Delete your data</a>. Deleted data may remain in Google's encrypted backups for up to 30 days before it is gone for good.</p>
+
+<h2>10. Children</h2>
+<p>HealthTwin is for people aged 18 and over and is not directed at children. If you believe a child has created an account, contact us and we will delete it.</p>
+
+<h2>11. Medical disclaimer</h2>
+<p>HealthTwin is not a medical device or healthcare provider. Its information is for general purposes only and is not a substitute for professional medical advice, diagnosis or treatment. Always ask your doctor about any medical question, and do not start, stop or change any medicine without your doctor.</p>
+
+<h2>12. Changes and contact</h2>
+<p>If this policy changes, the new version is posted here and in the app with a new date. Questions or requests: <a href="mailto:kar.suvra6682@gmail.com">kar.suvra6682@gmail.com</a></p>
+</main></body>
+</html>
