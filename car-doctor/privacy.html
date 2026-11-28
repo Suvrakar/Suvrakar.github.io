@@ -51,7 +51,7 @@ th{color:var(--muted);font-weight:600;}
 
 <p><strong>Cloud backup.</strong> If you create an account (email and password) in Settings → Backup &amp; restore, your backup — the text of your vehicles, logs, papers and settings, without photos — is stored in Google Firebase (Authentication and Cloud Firestore) under your account. Only you can read it; you can delete the account and backup in the app at any time (section 6). Backups you save to a file go wherever you choose.</p>
 
-<p><strong>Notifications.</strong> Service, paper and live-check reminders are created on your phone. If "News &amp; tips" is on, the app registers with Firebase Cloud Messaging and subscribes to general topics (language, vehicle types, free or Pro) so it can receive tips and recall notices. Turn it off in Settings → News &amp; tips.</p>
+<p><strong>Notifications.</strong> Service, paper and live-check reminders are created on your phone. If "News &amp; tips" is on, the app registers with Firebase Cloud Messaging and subscribes to general topics (language, vehicle types, free or Pro) so it can receive tips and recall notices. If you are signed in to cloud backup, the app also saves this phone's notification token and language under your account, so a message can reach you; it is deleted with your account. Turn news off in Settings → News &amp; tips.</p>
 
 <p><strong>Content updates.</strong> The app downloads vehicle models, service intervals and symptom guides from Firebase Remote Config. This uses a Firebase installation ID and sends no personal information.</p>
 
