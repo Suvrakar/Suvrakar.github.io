@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OBD2: Car Doctor AI Privacy Policy</title>
+<meta name="description" content="Privacy policy for OBD2: Car Doctor AI, the vehicle health, service log and OBD-II scanner app for Android.">
+<link rel="canonical" href="https://suvrakar.github.io/car-doctor/privacy.html">
+<style>
+:root{--bg:#ffffff;--fg:#1a1c21;--muted:#5b6270;--line:#e3e6ec;--accent:#0b7a63;}
+@media (prefers-color-scheme: dark){:root{--bg:#0e1015;--fg:#f2f4f7;--muted:#9aa3b2;--line:#2c313c;--accent:#3ddc97;}}
+html{background:var(--bg);}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px;}
+h1{font-size:28px;line-height:1.25;margin:0 0 4px;}
+h2{font-size:20px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--line);}
+a{color:var(--accent);}
+em{color:var(--muted);}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;display:block;overflow-x:auto;}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);}
+th{color:var(--muted);font-weight:600;}
+.lead{font-size:17px;}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0;}
+</style>
+</head>
+<body>
+<main>
+<h1>OBD2: Car Doctor AI — Privacy Policy</h1>
+<p><em>OBD2: Car Doctor AI (Android, package com.garidoctor.app) · Last updated: 28 November 2026</em></p>
+
+<p class="lead">OBD2: Car Doctor AI ("the app") helps you look after your vehicles: service reminders, a health score, papers, fuel, an OBD-II scanner and places nearby. It is made by Suvrakar. This policy explains what the app does with your information.</p>
+
+<div class="box"><strong>In short:</strong> your vehicles, logs, photos, scanner readings and saved mechanics stay on your phone. Nothing is uploaded unless you use an optional online feature: cloud backup (needs an account you create), "Read with AI", or Nearby search (sends your approximate location). The free version shows ads from Google AdMob; Pro has no ads. We do not sell your data.</div>
+
+<h2>1. Information that stays on your phone</h2>
+<table>
+<tr><th>Information</th><th>Where it stays</th><th>Why</th></tr>
+<tr><td>Vehicles, service log, fuel fill-ups, bills, papers (type, number, expiry date), checks, symptoms, odometer readings, interval settings</td><td>Only on your phone, in the app's private storage.</td><td>To give reminders, a health score, history and spending insights.</td></tr>
+<tr><td>Photos you take or pick (your vehicle, receipts, papers, the odometer)</td><td>Only on your phone. Picked through Android's photo picker or taken with your camera app. Never uploaded, except when you choose "Read with AI" (section 2).</td><td>To show your vehicle, keep receipts and read text from papers and bills.</td></tr>
+<tr><td>Text read from photos</td><td>Read on your phone by Google ML Kit (on-device text recognition in Google Play services). The photo is not uploaded for this.</td><td>To fill in dates, amounts and numbers for you.</td></tr>
+<tr><td>OBD-II scanner data (fault codes, live engine readings, vehicle identification number)</td><td>Read from your own ELM327 adapter over Bluetooth, Wi-Fi or USB, and kept only on your phone.</td><td>To explain fault codes, show live data and save checks to your history.</td></tr>
+<tr><td>Saved mechanics and places (name, phone number, type, note, location)</td><td>Only on your phone.</td><td>So you can call them or get directions in one tap.</td></tr>
+<tr><td>GPS trips (optional, on the Odometer screen)</td><td>Your location is used on your phone while the trip screen is open, only to add the distance driven. The route is not saved or uploaded.</td><td>To update the odometer automatically.</td></tr>
+<tr><td>Settings (language, region, currency, units, theme)</td><td>Only on your phone.</td><td>To show the app the way you chose.</td></tr>
+</table>
+
+<h2>2. Optional online features</h2>
+<p><strong>Nearby (mechanics, fuel and CNG, service centres, tyres, car wash).</strong> When you open Nearby and allow location, the app sends your approximate location, rounded to about 100 m, together with the kind of place you're looking for, to free OpenStreetMap search services: <a href="https://photon.komoot.io">Photon by komoot</a> and, if it is unavailable, the <a href="https://wiki.openstreetmap.org/wiki/Overpass_API">Overpass API</a>. The app also asks Photon for the name of your area. Location is used only while the Nearby screen is open, never in the background, and the app does not keep a record of where you have been. Results are cached on your phone for a day. "Search Google Maps" opens the Google Maps app or website, which then works under Google's privacy policy.</p>
+
+<p><strong>Read with AI.</strong> Papers and bills are first read on your phone. Only if you turn on Settings → AI reading → Cloud AI and tap "Read with AI" is that photo (or text) sent to Google's Gemini model through Firebase AI Logic, which returns the dates, amounts and items it finds. To keep the free daily limit fair, the app uses an anonymous Firebase ID and stores how many AI reads were used per day. Firebase App Check (Google Play Integrity) confirms requests come from the genuine app. Google processes this under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a> and the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</p>
+
+<p><strong>Cloud backup.</strong> If you create an account (email and password) in Settings → Backup &amp; restore, your backup — the text of your vehicles, logs, papers and settings, without photos — is stored in Google Firebase (Authentication and Cloud Firestore) under your account. Only you can read it; you can delete the account and backup in the app at any time (section 6). Backups you save to a file go wherever you choose.</p>
+
+<p><strong>Notifications.</strong> Service, paper and live-check reminders are created on your phone. If "News &amp; tips" is on, the app registers with Firebase Cloud Messaging and subscribes to general topics (language, vehicle types, free or Pro) so it can receive tips and recall notices. Turn it off in Settings → News &amp; tips.</p>
+
+<p><strong>Content updates.</strong> The app downloads vehicle models, service intervals and symptom guides from Firebase Remote Config. This uses a Firebase installation ID and sends no personal information.</p>
+
+<h2>3. Ads (free version)</h2>
+<p>The free version shows banner and optional rewarded ads from Google AdMob. Google may use your device's advertising ID, IP address and device information to show and measure ads, under <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>. In the European Economic Area and the UK, the app asks for your consent before any ad is requested, and you can change your choice in Settings → About → Ad privacy choices. You can reset or delete your advertising ID in your phone's settings. Car Doctor AI Pro has no ads.</p>
+
+<h2>4. Purchases</h2>
+<p>Pro is bought through Google Play Billing. Google handles the payment; the app only learns whether Pro is active and never sees your card details. Promo codes are checked on your phone.</p>
+
+<h2>5. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Used for</th></tr>
+<tr><td>Location (approximate and precise)</td><td>Nearby search and GPS trips, only while those screens are open; Bluetooth LE adapter scanning on Android 11 and older. Never in the background.</td></tr>
+<tr><td>Nearby devices (Bluetooth connect and scan)</td><td>Connecting to your OBD-II adapter. The scan is not used to work out your location.</td></tr>
+<tr><td>Notifications</td><td>Service, paper and live-check reminders, and news if you turn it on.</td></tr>
+<tr><td>Internet and network state</td><td>The online features above, and Wi-Fi OBD adapters.</td></tr>
+</table>
+<p>The camera is used through your phone's camera app and photos are picked with Android's photo picker, so the app needs no camera or storage permission.</p>
+
+<h2>6. Keeping and deleting your data</h2>
+<ul>
+<li><strong>On your phone:</strong> delete any entry in the app, or uninstall the app (or Settings → Apps → OBD2: Car Doctor AI → Clear storage) to erase everything.</li>
+<li><strong>Cloud backup account:</strong> Settings → Backup &amp; restore → Delete account and cloud backup deletes your backup, your sign-in and your AI usage counts immediately.</li>
+<li><strong>By email:</strong> write to <a href="mailto:kar.suvra6682@gmail.com?subject=Delete%20my%20Car%20Doctor%20data">kar.suvra6682@gmail.com</a>. See <a href="delete-data.html">Delete your data</a>.</li>
+</ul>
+<p>Anonymous AI usage counts contain no personal information. Nearby searches are not stored by the app. Data handled by Google, komoot or OpenStreetMap servers follows their own policies.</p>
+
+<h2>7. Sharing</h2>
+<p>We do not sell your data or share it for anyone else's marketing. Data leaves your phone only as described above: to Google (Firebase, Gemini, AdMob, Play services and Play Billing) as our service provider or ad network, and approximate location to the OpenStreetMap search services for Nearby.</p>
+
+<h2>8. Security</h2>
+<p>All online requests use encrypted connections (HTTPS). Cloud backups are protected by your account and by database rules that let each user read only their own backup.</p>
+
+<h2>9. Children</h2>
+<p>The app is meant for vehicle owners and is not directed at children under 13.</p>
+
+<h2>10. Not professional advice</h2>
+<p>Health scores, diagnoses and fault-code explanations are guidance only. Always confirm repairs with a qualified mechanic.</p>
+
+<h2>11. Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:kar.suvra6682@gmail.com">kar.suvra6682@gmail.com</a>.</p>
+</main>
+</body>
+</html>
