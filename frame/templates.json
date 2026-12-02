@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "templates": [
+    {
+      "id": "holiday_christmas_event_gold",
+      "name": "Golden Christmas",
+      "category": "SEASONAL",
+      "tagline": "Pine, candlelight and gold, framed like a keepsake.",
+      "colors": [
+        4280183631,
+        4279188780
+      ],
+      "accent": 4292457578,
+      "emoji": "",
+      "aspect": "R9_16",
+      "slots": 6,
+      "slotMs": 2200,
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 500,
+      "intro": {
+        "title": "Merry Christmas",
+        "subtitle": "With love, {name}"
+      },
+      "outro": {
+        "title": "Joy to the World",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "Home for the holidays",
+        "",
+        "Together",
+        "",
+        "Warm wishes",
+        ""
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "look": "LUXE",
+      "minAppVersion": 10
+    },
+    {
+      "id": "holiday_christmas_event_edition",
+      "name": "Christmas Edition",
+      "category": "SEASONAL",
+      "tagline": "A magazine cover for your family's Christmas.",
+      "colors": [
+        4289925675,
+        4284353048
+      ],
+      "accent": 4294305480,
+      "emoji": "",
+      "aspect": "R9_16",
+      "slots": 6,
+      "slotMs": 2200,
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "intro": {
+        "title": "Christmas",
+        "subtitle": "The {name} edition",
+        "fallbackTitle": "Christmas"
+      },
+      "outro": {
+        "title": "Season's Greetings",
+        "subtitle": "From the {name} family"
+      },
+      "captions": [
+        "The tree",
+        "",
+        "The table",
+        "",
+        "The people we love",
+        ""
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "look": "EDITORIAL",
+      "minAppVersion": 10
+    },
+    {
+      "id": "holiday_christmas_event_story",
+      "name": "A Christmas Story",
+      "category": "SEASONAL",
+      "tagline": "Letterboxed and cinematic, with snow falling all the way.",
+      "colors": [
+        4287306266,
+        4278917931
+      ],
+      "accent": 4292457578,
+      "emoji": "",
+      "aspect": "R9_16",
+      "slots": 7,
+      "slotMs": 2000,
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 500,
+      "intro": {
+        "title": "A Christmas Story",
+        "subtitle": "Starring {name}"
+      },
+      "outro": {
+        "title": "Merry Christmas",
+        "subtitle": "The end"
+      },
+      "captions": [
+        "Chapter one",
+        "",
+        "The snow",
+        "",
+        "Home",
+        ""
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "look": "CINEMATIC",
+      "minAppVersion": 10
+    },
+    {
+      "id": "holiday_silent_night_event",
+      "name": "Silent Night",
+      "category": "SEASONAL",
+      "tagline": "Quiet, clean and calm: Christmas in black on white.",
+      "colors": [
+        4280232247,
+        4279310375
+      ],
+      "accent": 4279505940,
+      "emoji": "",
+      "aspect": "R4_5",
+      "slots": 6,
+      "slotMs": 2200,
+      "filterId": "none",
+      "transition": "FADE_WHITE",
+      "transitionMs": 500,
+      "intro": {
+        "title": "Silent Night",
+        "subtitle": "Christmas with {name}"
+      },
+      "outro": {
+        "title": "Peace and Joy",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "Still",
+        "",
+        "Bright",
+        "",
+        "Calm",
+        ""
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "look": "MINIMAL",
+      "minAppVersion": 10
+    },
+    {
+      "id": "holiday_greetings_brand",
+      "name": "Season's Greetings",
+      "category": "BUSINESS",
+      "tagline": "Holiday wishes from your brand to every customer.",
+      "colors": [
+        4279118407,
+        4278721070
+      ],
+      "accent": 4292457578,
+      "emoji": "",
+      "aspect": "R9_16",
+      "slots": 5,
+      "slotMs": 2200,
+      "filterId": "none",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "intro": {
+        "title": "Season's Greetings",
+        "subtitle": "from {brand}"
+      },
+      "outro": {
+        "title": "Happy Holidays",
+        "subtitle": "{cta}"
+      },
+      "captions": [
+        "Thank you",
+        "",
+        "For a wonderful year",
+        "",
+        "See you in the new year"
+      ],
+      "fields": [
+        "BRAND",
+        "CTA"
+      ],
+      "pro": true,
+      "badge": "New",
+      "look": "LUXE",
+      "minAppVersion": 10
+    }
+  ],
+  "featured": [
+    "holiday_christmas_event_gold",
+    "holiday_christmas_event_edition",
+    "holiday_christmas_event_story",
+    "holiday_silent_night_event",
+    "holiday_greetings_brand",
+    "timeless_wedding",
+    "cinematic_journey",
+    "birthday_editorial",
+    "year_in_review",
+    "product_launch",
+    "editorial_grid",
+    "taped_birthday",
+    "ransom_birthday",
+    "gold_invite",
+    "circle_birthday",
+    "booth_birthday",
+    "birthday_collage",
+    "scrapbook_birthday",
+    "bunting_party",
+    "party_polaroids",
+    "anniversary_collage",
+    "birthday_bash",
+    "love_polaroids",
+    "kids_party",
+    "getaway",
+    "friends_forever",
+    "quick_reel"
+  ],
+  "hidden": []
+}
