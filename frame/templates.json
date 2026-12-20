@@ -206,6 +206,427 @@
       "badge": "New",
       "look": "LUXE",
       "minAppVersion": 10
+    },
+    {
+      "id": "photo_dump_month",
+      "name": "Photo Dump",
+      "category": "SOCIAL",
+      "tagline": "Ten quick cuts of your month. The dump everyone posts.",
+      "colors": [
+        4280232247,
+        4279310375
+      ],
+      "accent": 4294286859,
+      "slots": 10,
+      "slotMs": 900,
+      "filterId": "punch",
+      "transition": "WHIP_LEFT",
+      "transitionMs": 250,
+      "intro": {
+        "title": "{title} dump",
+        "fallbackTitle": "Photo dump"
+      },
+      "outro": {
+        "title": "That's a wrap"
+      },
+      "fields": [
+        "TITLE"
+      ],
+      "look": "EDITORIAL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "day_in_my_life",
+      "name": "A Day in My Life",
+      "category": "SOCIAL",
+      "tagline": "Morning to night, with the time on every moment.",
+      "colors": [
+        4294309364,
+        4293387748
+      ],
+      "accent": 4279505940,
+      "slots": 8,
+      "slotMs": 1600,
+      "filterId": "fresh",
+      "transition": "FADE_WHITE",
+      "transitionMs": 350,
+      "intro": {
+        "title": "A day in my life",
+        "subtitle": "{name}"
+      },
+      "outro": {
+        "title": "See you tomorrow"
+      },
+      "captions": [
+        "7:00 · Wake up",
+        "8:15 · Coffee",
+        "9:00 · On the way",
+        "12:30 · Lunch",
+        "15:00 · Work mode",
+        "18:40 · Golden hour",
+        "20:00 · Dinner",
+        "23:00 · Goodnight"
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "look": "MINIMAL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "pov_story",
+      "name": "POV",
+      "category": "SOCIAL",
+      "tagline": "The POV trend: one line, your clips, a big reaction.",
+      "colors": [
+        4280163147,
+        4278913810
+      ],
+      "accent": 4292457578,
+      "slots": 6,
+      "slotMs": 1500,
+      "filterId": "teal",
+      "transition": "ZOOM_IN",
+      "transitionMs": 300,
+      "intro": {
+        "title": "POV: {name} was right"
+      },
+      "outro": {
+        "title": "Would you?"
+      },
+      "fields": [
+        "NAME"
+      ],
+      "look": "CINEMATIC",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "glow_up_reveal",
+      "name": "Before & After",
+      "category": "SOCIAL",
+      "tagline": "The glow-up reveal: before, then after.",
+      "colors": [
+        4286328082,
+        4282586119
+      ],
+      "accent": 4294818420,
+      "slots": 2,
+      "slotMs": 2600,
+      "filterId": "crisp",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "intro": {
+        "title": "The glow up"
+      },
+      "outro": {
+        "title": "Worth it"
+      },
+      "captions": [
+        "Before",
+        "After"
+      ],
+      "look": "EDITORIAL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "outfit_check",
+      "name": "Outfit Check",
+      "category": "SOCIAL",
+      "tagline": "Your look of the day in a magazine-style collage.",
+      "colors": [
+        4286781507,
+        4283043370
+      ],
+      "accent": 4294551764,
+      "slots": 4,
+      "slotMs": 2200,
+      "filterId": "clean",
+      "transition": "FADE_BLACK",
+      "transitionMs": 400,
+      "collage": "HERO",
+      "header": {
+        "title": "Outfit check",
+        "subtitle": "{name}"
+      },
+      "fields": [
+        "NAME"
+      ],
+      "look": "EDITORIAL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "what_i_ate_today",
+      "name": "What I Ate Today",
+      "category": "SOCIAL",
+      "tagline": "A food diary from breakfast to dessert.",
+      "colors": [
+        4294829706,
+        4294747557
+      ],
+      "accent": 4293870660,
+      "emoji": "🍽️",
+      "slots": 4,
+      "slotMs": 2200,
+      "filterId": "vivid",
+      "transition": "ZOOM_IN",
+      "transitionMs": 300,
+      "intro": {
+        "title": "What I ate today",
+        "emoji": "🍳"
+      },
+      "outro": {
+        "title": "Yum",
+        "emoji": "🍰"
+      },
+      "captions": [
+        "Breakfast",
+        "Lunch",
+        "Snack",
+        "Dinner"
+      ],
+      "stickers": [
+        "🍳",
+        "🥗",
+        "🍪",
+        "🍜"
+      ],
+      "look": "PLAYFUL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "aspect": "R9_16"
+    },
+    {
+      "id": "top_five_countdown",
+      "name": "Top 5",
+      "category": "SOCIAL",
+      "tagline": "A countdown from #5 to #1. Made for comments.",
+      "colors": [
+        4279179050,
+        4278322711
+      ],
+      "accent": 4281908728,
+      "slots": 5,
+      "slotMs": 2000,
+      "filterId": "punch",
+      "transition": "WHIP_RIGHT",
+      "transitionMs": 280,
+      "intro": {
+        "title": "My top 5"
+      },
+      "outro": {
+        "title": "Which one is yours?"
+      },
+      "captions": [
+        "#5",
+        "#4",
+        "#3",
+        "#2",
+        "#1"
+      ],
+      "fields": [],
+      "look": "CINEMATIC",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "thank_you_followers",
+      "name": "Thank You",
+      "category": "CELEBRATE",
+      "tagline": "Celebrate a follower milestone with a heartfelt thank-you.",
+      "colors": [
+        4280171146,
+        4278916403
+      ],
+      "accent": 4292457578,
+      "slots": 6,
+      "slotMs": 1800,
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "intro": {
+        "title": "Thank you",
+        "subtitle": "for being here"
+      },
+      "outro": {
+        "title": "Here's to more",
+        "subtitle": "{name}"
+      },
+      "fields": [
+        "NAME"
+      ],
+      "look": "LUXE",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "weekend_recap",
+      "name": "Weekend Recap",
+      "category": "SOCIAL",
+      "tagline": "Your weekend on a strip of film.",
+      "colors": [
+        4280886564,
+        4278979081
+      ],
+      "accent": 4294688548,
+      "slots": 4,
+      "slotMs": 2200,
+      "filterId": "film",
+      "transition": "FADE_BLACK",
+      "transitionMs": 400,
+      "collage": "FILMSTRIP",
+      "header": {
+        "title": "Weekend recap"
+      },
+      "look": "CINEMATIC",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "new_year_in_review_free",
+      "name": "My Year in Photos",
+      "category": "SEASONAL",
+      "tagline": "Your best photos of the year, with a little sparkle.",
+      "colors": [
+        4280163147,
+        4278913056
+      ],
+      "accent": 4292457578,
+      "slots": 10,
+      "slotMs": 1300,
+      "filterId": "dream",
+      "transition": "FADE_WHITE",
+      "transitionMs": 350,
+      "intro": {
+        "title": "{title} in photos",
+        "fallbackTitle": "My year in photos"
+      },
+      "outro": {
+        "title": "Thank you, {title}",
+        "fallbackTitle": "Thank you, this year"
+      },
+      "fields": [
+        "TITLE"
+      ],
+      "look": "LUXE",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "progress_journey",
+      "name": "Progress",
+      "category": "SOCIAL",
+      "tagline": "Gym, art or any skill: from day one to today.",
+      "colors": [
+        4294309364,
+        4293387748
+      ],
+      "accent": 4279505940,
+      "slots": 4,
+      "slotMs": 2200,
+      "filterId": "crisp",
+      "transition": "ZOOM_IN",
+      "transitionMs": 320,
+      "intro": {
+        "title": "Progress, not perfection"
+      },
+      "outro": {
+        "title": "Keep going"
+      },
+      "captions": [
+        "Day 1",
+        "Week 4",
+        "Week 8",
+        "Today"
+      ],
+      "look": "MINIMAL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "emoji": "",
+      "aspect": "R9_16"
+    },
+    {
+      "id": "pet_diaries",
+      "name": "Pet Diaries",
+      "category": "SOCIAL",
+      "tagline": "A day in your pet's life, with paws and all.",
+      "colors": [
+        4290508752,
+        4294829706
+      ],
+      "accent": 4279673674,
+      "emoji": "🐾",
+      "slots": 6,
+      "slotMs": 1800,
+      "filterId": "instant",
+      "transition": "ZOOM_IN",
+      "transitionMs": 300,
+      "intro": {
+        "title": "{name}'s day",
+        "fallbackTitle": "Pet diaries",
+        "emoji": "🐾"
+      },
+      "outro": {
+        "title": "Best friend",
+        "emoji": "🐶"
+      },
+      "captions": [
+        "Good morning",
+        "Snack time",
+        "Zoomies",
+        "Nap",
+        "Play",
+        "Goodnight"
+      ],
+      "stickers": [
+        "🐾",
+        "🦴",
+        "",
+        "💤",
+        "🎾",
+        ""
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "look": "PLAYFUL",
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "aspect": "R9_16"
     }
   ],
   "featured": [
@@ -214,6 +635,12 @@
     "holiday_christmas_event_story",
     "holiday_silent_night_event",
     "holiday_greetings_brand",
+    "photo_dump_month",
+    "day_in_my_life",
+    "pov_story",
+    "top_five_countdown",
+    "what_i_ate_today",
+    "glow_up_reveal",
     "timeless_wedding",
     "cinematic_journey",
     "birthday_editorial",
