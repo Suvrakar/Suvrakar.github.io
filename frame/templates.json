@@ -421,7 +421,7 @@
       ],
       "accent": 4294959242,
       "slots": 8,
-      "slotMs": 1500,
+      "slotMs": 1300,
       "intro": {
         "title": "Goodbye 2026",
         "subtitle": "",
@@ -531,7 +531,7 @@
       ],
       "accent": 4294959242,
       "slots": 5,
-      "slotMs": 1800,
+      "slotMs": 1300,
       "intro": {
         "title": "My 2027 goals",
         "subtitle": "{name}",
