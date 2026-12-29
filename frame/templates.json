@@ -2,6 +2,690 @@
   "schema": 1,
   "templates": [
     {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_gold_luxe",
+      "name": "Golden New Year",
+      "category": "SEASONAL",
+      "tagline": "Black and gold midnight wishes, framed like a keepsake.",
+      "colors": [
+        4278913810,
+        4280031760
+      ],
+      "accent": 4292128567,
+      "slots": 6,
+      "slotMs": 2200,
+      "intro": {
+        "title": "Happy New Year",
+        "subtitle": "With love, {name}"
+      },
+      "outro": {
+        "title": "Cheers to 2027",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "Thank you, 2026",
+        "",
+        "Every moment",
+        "",
+        "Here's to more",
+        ""
+      ],
+      "look": "LUXE"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "glow",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_wishes_for_you",
+      "name": "New Year Wishes",
+      "category": "SEASONAL",
+      "tagline": "A personal wish for someone special, in soft gold light.",
+      "colors": [
+        4279898163,
+        4279044639
+      ],
+      "accent": 4294174123,
+      "slots": 5,
+      "slotMs": 2400,
+      "intro": {
+        "title": "For {name}",
+        "subtitle": "My wishes for 2027",
+        "fallbackTitle": "For you"
+      },
+      "outro": {
+        "title": "Happy New Year",
+        "subtitle": "Always with you"
+      },
+      "captions": [
+        "Health",
+        "Happiness",
+        "Peace",
+        "Love",
+        "Success"
+      ],
+      "look": "LUXE"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_family_wishes",
+      "name": "Family New Year",
+      "category": "SEASONAL",
+      "tagline": "Warm New Year greetings from your whole family.",
+      "colors": [
+        4280947728,
+        4279503368
+      ],
+      "accent": 4292128567,
+      "slots": 6,
+      "slotMs": 2200,
+      "intro": {
+        "title": "Happy New Year",
+        "subtitle": "From the {name} family",
+        "fallbackTitle": "Happy New Year"
+      },
+      "outro": {
+        "title": "Peace, Love & Joy",
+        "subtitle": "The {name} family"
+      },
+      "captions": [
+        "Together",
+        "",
+        "Grateful",
+        "",
+        "Hopeful",
+        ""
+      ],
+      "look": "LUXE"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "film",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_edition",
+      "name": "The 2027 Edition",
+      "category": "SEASONAL",
+      "tagline": "A magazine cover for your new year.",
+      "colors": [
+        4279243800,
+        4281020214
+      ],
+      "accent": 4293449904,
+      "slots": 6,
+      "slotMs": 2200,
+      "intro": {
+        "title": "2027",
+        "subtitle": "The {name} edition",
+        "fallbackTitle": "2027"
+      },
+      "outro": {
+        "title": "New Year, New Chapter",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "The look back",
+        "",
+        "The best bits",
+        "",
+        "The year ahead",
+        ""
+      ],
+      "look": "EDITORIAL"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "teal",
+      "transition": "FADE_BLACK",
+      "transitionMs": 500,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_midnight_film",
+      "name": "Midnight",
+      "category": "SEASONAL",
+      "tagline": "Letterboxed and cinematic: the countdown to midnight.",
+      "colors": [
+        4278519311,
+        4279899206
+      ],
+      "accent": 4292128567,
+      "slots": 7,
+      "slotMs": 2000,
+      "intro": {
+        "title": "Before Midnight",
+        "subtitle": "Starring {name}"
+      },
+      "outro": {
+        "title": "Happy New Year",
+        "subtitle": "See you in 2027"
+      },
+      "captions": [
+        "Ten",
+        "",
+        "Five",
+        "",
+        "Three",
+        "Two",
+        "One"
+      ],
+      "look": "CINEMATIC"
+    },
+    {
+      "emoji": "",
+      "aspect": "R4_5",
+      "filterId": "none",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_fresh_start",
+      "name": "Fresh Start",
+      "category": "SEASONAL",
+      "tagline": "Clean, calm and hopeful: a quiet new beginning.",
+      "colors": [
+        4294440174,
+        4293781727
+      ],
+      "accent": 4279900698,
+      "slots": 6,
+      "slotMs": 2200,
+      "intro": {
+        "title": "2027",
+        "subtitle": "A fresh start, {name}",
+        "fallbackTitle": "2027"
+      },
+      "outro": {
+        "title": "Happy New Year",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "Breathe",
+        "",
+        "Begin",
+        "",
+        "Believe",
+        ""
+      ],
+      "look": "MINIMAL"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "blush",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_champagne_toast",
+      "name": "Champagne Toast",
+      "category": "SEASONAL",
+      "tagline": "Rosé gold and bubbles for the first toast of the year.",
+      "colors": [
+        4281999146,
+        4280160278
+      ],
+      "accent": 4294100660,
+      "slots": 6,
+      "slotMs": 2000,
+      "intro": {
+        "title": "Cheers to 2027",
+        "subtitle": "Raise a glass, {name}"
+      },
+      "outro": {
+        "title": "Happy New Year",
+        "subtitle": "Cheers!"
+      },
+      "captions": [
+        "To friends",
+        "",
+        "To family",
+        "",
+        "To us",
+        ""
+      ],
+      "look": "EDITORIAL"
+    },
+    {
+      "emoji": "",
+      "aspect": "R4_5",
+      "filterId": "none",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "BRAND",
+        "CTA"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_brand_greetings",
+      "name": "New Year Greetings",
+      "category": "BUSINESS",
+      "tagline": "New Year wishes from your brand to every customer.",
+      "colors": [
+        4294440174,
+        4293781727
+      ],
+      "accent": 4287261983,
+      "slots": 5,
+      "slotMs": 2200,
+      "intro": {
+        "title": "Happy New Year",
+        "subtitle": "from {brand}"
+      },
+      "outro": {
+        "title": "See You in 2027",
+        "subtitle": "{cta}"
+      },
+      "captions": [
+        "Thank you",
+        "",
+        "For a wonderful year",
+        "",
+        "More to come"
+      ],
+      "look": "MINIMAL"
+    },
+    {
+      "emoji": "🎆",
+      "aspect": "R9_16",
+      "filterId": "punch",
+      "transition": "ZOOM_IN",
+      "transitionMs": 300,
+      "fields": [
+        "NAME"
+      ],
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_hello_2027",
+      "name": "Hello 2027",
+      "category": "SEASONAL",
+      "tagline": "Goodbye 2026, hello 2027: sparkles, stickers and your best bits.",
+      "colors": [
+        4279503420,
+        4282129016,
+        4289995610
+      ],
+      "accent": 4294959242,
+      "slots": 8,
+      "slotMs": 1500,
+      "intro": {
+        "title": "Goodbye 2026",
+        "subtitle": "",
+        "emoji": "✨"
+      },
+      "outro": {
+        "title": "Hello 2027!",
+        "subtitle": "{name}",
+        "emoji": "🎆"
+      },
+      "captions": [
+        "Best moments",
+        "",
+        "",
+        "Highlights",
+        "",
+        "",
+        "Here we go",
+        ""
+      ],
+      "stickers": [
+        "✨",
+        "",
+        "🥂",
+        "",
+        "🎉",
+        "",
+        "🎆",
+        ""
+      ],
+      "look": "PLAYFUL"
+    },
+    {
+      "emoji": "🎇",
+      "aspect": "R9_16",
+      "filterId": "vivid",
+      "transition": "ZOOM_IN",
+      "transitionMs": 250,
+      "fields": [
+        "NAME"
+      ],
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_countdown",
+      "name": "Countdown",
+      "category": "SEASONAL",
+      "tagline": "Fast cuts down to midnight: 3, 2, 1… Happy New Year!",
+      "colors": [
+        4278190080,
+        4279899206
+      ],
+      "accent": 4294956800,
+      "slots": 6,
+      "slotMs": 1200,
+      "intro": {
+        "title": "Ready?",
+        "subtitle": "",
+        "emoji": "⏰"
+      },
+      "outro": {
+        "title": "Happy New Year!",
+        "subtitle": "{name}",
+        "emoji": "🎇"
+      },
+      "captions": [
+        "5",
+        "4",
+        "3",
+        "2",
+        "1",
+        "Midnight!"
+      ],
+      "look": "PLAYFUL"
+    },
+    {
+      "emoji": "📝",
+      "aspect": "R9_16",
+      "filterId": "vivid",
+      "transition": "WHIP_LEFT",
+      "transitionMs": 300,
+      "fields": [
+        "NAME"
+      ],
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_resolutions",
+      "name": "My 2027 Goals",
+      "category": "SOCIAL",
+      "tagline": "Your resolutions, one photo at a time.",
+      "colors": [
+        4279188798,
+        4279987038
+      ],
+      "accent": 4294959242,
+      "slots": 5,
+      "slotMs": 1800,
+      "intro": {
+        "title": "My 2027 goals",
+        "subtitle": "{name}",
+        "emoji": "📝"
+      },
+      "outro": {
+        "title": "Let's go, 2027",
+        "subtitle": "",
+        "emoji": "💪"
+      },
+      "captions": [
+        "Move more",
+        "Read more",
+        "Travel",
+        "Save",
+        "Be kind"
+      ],
+      "look": "PLAYFUL"
+    },
+    {
+      "emoji": "🥳",
+      "aspect": "R9_16",
+      "filterId": "punch",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": false,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "new_year_eve_party",
+      "name": "New Year's Eve Party",
+      "category": "SEASONAL",
+      "tagline": "Polaroids from the best party of the year.",
+      "colors": [
+        4279897916,
+        4283046507
+      ],
+      "accent": 4294956800,
+      "slots": 6,
+      "slotMs": 2000,
+      "collage": "POLAROIDS",
+      "header": {
+        "title": "New Year's Eve",
+        "subtitle": "{name}"
+      },
+      "photoLabels": [
+        "Countdown",
+        "Cheers!",
+        "Midnight",
+        "Dance",
+        "Besties",
+        "2027"
+      ],
+      "intro": {
+        "title": "New Year's Eve",
+        "subtitle": "{name}",
+        "emoji": "🥳"
+      },
+      "outro": {
+        "title": "Happy New Year!",
+        "subtitle": "",
+        "emoji": "🎆"
+      },
+      "look": "PLAYFUL"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "wishes_best_gold",
+      "name": "Best Wishes",
+      "category": "CELEBRATE",
+      "tagline": "Gold-on-black wishes for any special day.",
+      "colors": [
+        4278913810,
+        4280031760
+      ],
+      "accent": 4292128567,
+      "slots": 5,
+      "slotMs": 2400,
+      "intro": {
+        "title": "Best Wishes",
+        "subtitle": "For {name}",
+        "fallbackTitle": "Best Wishes"
+      },
+      "outro": {
+        "title": "With Love",
+        "subtitle": "Always"
+      },
+      "captions": [
+        "Joy",
+        "",
+        "Health",
+        "",
+        "Happiness"
+      ],
+      "look": "LUXE"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "glow",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "wishes_congrats_luxe",
+      "name": "Congratulations",
+      "category": "CELEBRATE",
+      "tagline": "Champagne-gold congratulations for a big moment.",
+      "colors": [
+        4279509309,
+        4278849568
+      ],
+      "accent": 4294174123,
+      "slots": 5,
+      "slotMs": 2200,
+      "intro": {
+        "title": "Congratulations",
+        "subtitle": "{name}",
+        "fallbackTitle": "Congratulations"
+      },
+      "outro": {
+        "title": "So Proud of You",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "You did it",
+        "",
+        "The journey",
+        "",
+        "What's next"
+      ],
+      "look": "LUXE"
+    },
+    {
+      "emoji": "",
+      "aspect": "R4_5",
+      "filterId": "none",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "wishes_warm_minimal",
+      "name": "Warm Wishes",
+      "category": "CELEBRATE",
+      "tagline": "A quiet, heartfelt message on clean white.",
+      "colors": [
+        4294440174,
+        4293781727
+      ],
+      "accent": 4279900698,
+      "slots": 5,
+      "slotMs": 2400,
+      "intro": {
+        "title": "Warm Wishes",
+        "subtitle": "To {name}",
+        "fallbackTitle": "Warm Wishes"
+      },
+      "outro": {
+        "title": "Thinking of You",
+        "subtitle": ""
+      },
+      "captions": [
+        "With love",
+        "",
+        "With hope",
+        "",
+        "With you"
+      ],
+      "look": "MINIMAL"
+    },
+    {
+      "emoji": "",
+      "aspect": "R9_16",
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 450,
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "minAppVersion": 10,
+      "id": "wishes_eid_gold",
+      "name": "Eid Mubarak",
+      "category": "SEASONAL",
+      "tagline": "Golden Eid wishes for the whole family.",
+      "colors": [
+        4278921764,
+        4278588431
+      ],
+      "accent": 4292128567,
+      "slots": 5,
+      "slotMs": 2400,
+      "intro": {
+        "title": "Eid Mubarak",
+        "subtitle": "With love, {name}"
+      },
+      "outro": {
+        "title": "Eid Mubarak",
+        "subtitle": "From the {name} family"
+      },
+      "captions": [
+        "Family",
+        "",
+        "Blessings",
+        "",
+        "Together"
+      ],
+      "look": "LUXE"
+    },
+    {
       "id": "holiday_christmas_event_gold",
       "name": "Golden Christmas",
       "category": "SEASONAL",
@@ -38,7 +722,6 @@
         "NAME"
       ],
       "pro": true,
-      "badge": "New",
       "look": "LUXE",
       "minAppVersion": 10
     },
@@ -80,7 +763,6 @@
         "NAME"
       ],
       "pro": true,
-      "badge": "New",
       "look": "EDITORIAL",
       "minAppVersion": 10
     },
@@ -121,7 +803,6 @@
         "NAME"
       ],
       "pro": true,
-      "badge": "New",
       "look": "CINEMATIC",
       "minAppVersion": 10
     },
@@ -162,7 +843,6 @@
         "NAME"
       ],
       "pro": true,
-      "badge": "New",
       "look": "MINIMAL",
       "minAppVersion": 10
     },
@@ -203,7 +883,6 @@
         "CTA"
       ],
       "pro": true,
-      "badge": "New",
       "look": "LUXE",
       "minAppVersion": 10
     },
@@ -630,6 +1309,20 @@
     }
   ],
   "featured": [
+    "new_year_gold_luxe",
+    "new_year_wishes_for_you",
+    "new_year_family_wishes",
+    "new_year_edition",
+    "new_year_midnight_film",
+    "new_year_fresh_start",
+    "new_year_champagne_toast",
+    "new_year_brand_greetings",
+    "new_year_hello_2027",
+    "new_year_countdown",
+    "new_year_resolutions",
+    "new_year_eve_party",
+    "wishes_best_gold",
+    "wishes_congrats_luxe",
     "holiday_christmas_event_gold",
     "holiday_christmas_event_edition",
     "holiday_christmas_event_story",
