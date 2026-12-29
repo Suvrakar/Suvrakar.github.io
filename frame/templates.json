@@ -523,6 +523,49 @@
       "look": "PLAYFUL"
     },
     {
+      "id": "new_year",
+      "name": "New Year",
+      "category": "SEASONAL",
+      "tagline": "Midnight sparkle for a fresh start.",
+      "colors": [
+        4278519311,
+        4279899206,
+        4282133132
+      ],
+      "accent": 4294953293,
+      "emoji": "🎆",
+      "aspect": "R9_16",
+      "slots": 8,
+      "slotMs": 1500,
+      "filterId": "punch",
+      "transition": "FADE_WHITE",
+      "transitionMs": 300,
+      "intro": {
+        "title": "Goodbye 2026",
+        "subtitle": "Hello 2027"
+      },
+      "outro": {
+        "title": "Happy New Year!",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "Best moments",
+        "",
+        "",
+        "Highlights",
+        "",
+        "",
+        "Here we go",
+        ""
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "look": "LUXE",
+      "minAppVersion": 10
+    },
+    {
       "emoji": "",
       "aspect": "R9_16",
       "filterId": "warm",
