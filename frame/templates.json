@@ -2,6 +2,47 @@
   "schema": 1,
   "templates": [
     {
+      "id": "new_year_fireworks",
+      "name": "Fireworks 2027",
+      "category": "SEASONAL",
+      "tagline": "Glowing gold 2027 and midnight sparks: the classic New Year intro.",
+      "colors": [
+        4278190080,
+        4278846722
+      ],
+      "accent": 4294944550,
+      "emoji": "",
+      "aspect": "R9_16",
+      "slots": 6,
+      "slotMs": 2000,
+      "filterId": "warm",
+      "transition": "FADE_WHITE",
+      "transitionMs": 350,
+      "intro": {
+        "title": "2027",
+        "subtitle": "Happy New Year"
+      },
+      "outro": {
+        "title": "Happy New Year",
+        "subtitle": "{name}"
+      },
+      "captions": [
+        "",
+        "Best moments",
+        "",
+        "Together",
+        "",
+        "Here's to 2027"
+      ],
+      "fields": [
+        "NAME"
+      ],
+      "pro": true,
+      "badge": "New",
+      "look": "PLAYFUL",
+      "minAppVersion": 10
+    },
+    {
       "emoji": "",
       "aspect": "R9_16",
       "filterId": "warm",
@@ -1430,6 +1471,7 @@
     }
   ],
   "featured": [
+    "new_year_fireworks",
     "new_year_gold_luxe",
     "new_year_wishes_for_you",
     "new_year_family_wishes",
